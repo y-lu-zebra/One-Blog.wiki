@@ -1,0 +1,6 @@
+One Blog wikiへようこそ！
+
+## 参考サイト
+
+- [Django 公式ドキュメント](https://docs.djangoproject.com/ja/5.0/)
+- [Django Rest Framework](https://www.django-rest-framework.org/)
