@@ -6,3 +6,4 @@ One Blog wikiへようこそ！
 - [Django Rest Framework](https://www.django-rest-framework.org/)
 - [バッジ作成](https://shields.io/badges)
 - [バッジアイコン検索](https://simpleicons.org/)
+- [Python 用の .gitignore テンプレート](https://github.com/github/gitignore/blob/main/Python.gitignore)
