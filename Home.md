@@ -7,6 +7,7 @@ One Blog wikiへようこそ！
 - [Flake8](https://flake8.pycqa.org/en/latest/)
 - [Black](https://black.readthedocs.io/en/stable/index.html)
 - [isort](https://pycqa.github.io/isort/)
+- [mypy](https://mypy.readthedocs.io/en/stable/)
 - [バッジ作成](https://shields.io/badges)
 - [バッジアイコン検索](https://simpleicons.org/)
 - [Python 用の .gitignore テンプレート](https://github.com/github/gitignore/blob/main/Python.gitignore)
