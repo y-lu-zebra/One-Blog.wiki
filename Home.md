@@ -10,4 +10,5 @@ One Blog wikiへようこそ！
 - [mypy](https://mypy.readthedocs.io/en/stable/)
 - [バッジ作成](https://shields.io/badges)
 - [バッジアイコン検索](https://simpleicons.org/)
+- [Mermaid のドキュメント](https://mermaid.js.org/intro/)
 - [Python 用の .gitignore テンプレート](https://github.com/github/gitignore/blob/main/Python.gitignore)
