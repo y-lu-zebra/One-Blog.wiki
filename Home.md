@@ -14,3 +14,4 @@ One Blog wikiへようこそ！
 - [Python 用の .gitignore テンプレート](https://github.com/github/gitignore/blob/main/Python.gitignore)
 - [Next.js](https://nextjs.org/docs)
 - [Prettier](https://prettier.io/docs/en/)
+- [ESLint](https://eslint.org/docs/latest/)
